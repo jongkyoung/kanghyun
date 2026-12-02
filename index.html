@@ -278,6 +278,15 @@
     font-family: var(--serif); font-weight: 700; font-size: 14.5px;
     color: var(--ink); margin-bottom: 6px;
   }
+  .way-item p + p { margin-top: 10px; }
+  .way-item strong { color: var(--ink); font-weight: 700; }
+  .way-sub { font-size: 13px; color: var(--label); }
+  .way-link {
+    display: inline-block; margin-top: 12px; padding: 9px 18px;
+    border-radius: 999px; background: var(--indigo); color: #fff;
+    font-size: 13.5px; text-decoration: none;
+  }
+  .way-link:focus-visible { outline: 2px solid var(--indigo-deep); outline-offset: 2px; }
   .map-links { display: flex; justify-content: center; gap: 12px; margin-top: 22px; }
   .map-links a {
     display: inline-block; padding: 12px 22px; border-radius: 999px;
@@ -416,11 +425,14 @@
     <div class="way">
       <div class="way-item">
         <p class="way-title">주차 안내</p>
-        <p>갈마복합커뮤니티센터 공영주차장을 이용해 주세요.<br>270대 규모이며 주말에는 무료입니다.</p>
+        <p>하객분들께서는 <strong>갈마복합커뮤니티센터 공영주차장</strong>을 이용해 주세요.<br>
+        <span class="way-sub">대전광역시 서구 갈마중로 21 · 270대 주차 가능 · 주말 무료</span></p>
       </div>
       <div class="way-item">
-        <p class="way-title">주차장에서 오시는 길</p>
-        <p>주차 후 드롭존 출입구로 나와 센터 뒤편 동산멘션 방향으로 직진하면, 동산멘션 정문 쪽에 벨노아가 있습니다. 도보 2~3분 거리입니다.</p>
+        <p class="way-title">주차장에서 벨노아까지</p>
+        <p>주차 후 드롭존 출입구로 나와 센터 뒤편 동산멘션 방향으로 도보 2~3분 거리입니다. 정문 입구는 <strong>'굴렁쇠막창' 간판</strong>을 보고 안쪽으로 들어오시면 됩니다.</p>
+        <p>사진과 함께 이동 경로가 자세히 안내되어 있으니 아래에서 꼭 확인해 주세요.</p>
+        <a class="way-link" href="https://belnoa.com/location" target="_blank" rel="noopener">사진으로 오시는 길 보기</a>
       </div>
     </div>
   </section>
